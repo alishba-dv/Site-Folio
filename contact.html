@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+     <div class="navbar">
+
+    <a href="home.html" class="nav-element">
+        Home
+       </a>
+       <a href="form.html" class="nav-element">
+        Add Profile
+       </a>
+       <a href="about.html" class="nav-element">
+        About Us
+       </a>
+       <a href="contact.html" class="nav-element">
+        Contact Us
+       </a>
+
+       </div>
+    
+    <div class="form-bg">
+
+        About Us
+
+        <div class="form">
+
+        <p>
+            <label for="query">Message: </label>
+            <textarea rows="10" cols="50" type="text" placeholder="enter here....." >
+
+            </textarea>
+        </p>
+
+        <button  onclick=messagebutton()  class="submit-btn" >Send Message</button>
+
+        </div>
+    </div>
+
+    <script>
+        function messagebutton(){
+            window.alert("Message sent succesfully");
+            location.href="profiles.html";
+        }
+    </script>
+</body>
+</html>
